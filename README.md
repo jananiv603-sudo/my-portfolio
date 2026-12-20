@@ -1,0 +1,70 @@
+# My Personal Portfolio Website
+
+Welcome to my personal portfolio! This website showcases my profile, technical skills, projects, and contact information.
+
+## About
+
+This portfolio website was developed as part of my Week 1 Web Development Internship assignment at SkillMe. It was created using HTML and CSS to build a clean, simple, and user-friendly personal portfolio.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- CSS Variables
+- Flexbox
+
+## Portfolio Sections
+
+- **Header:** Website navigation.
+- **About:** Personal introduction and profile photo.
+- **Projects:** Three project cards with descriptions and GitHub links.
+- **Contact:** Contact information and links.
+
+## Features
+
+- Semantic HTML structure using header, nav, main, section and footer.
+- Navigation links to different sections of the page.
+- Consistent colours and fonts using CSS variables.
+- Flexbox layout for navigation and project cards.
+- Project buttons linking to GitHub repositories.
+- Profile image with meaningful alternative text.
+
+## My Projects
+
+### 1. Simple Login & Registration
+
+A simple login and registration application.
+
+[View GitHub Repository](https://github.com/jananiv603-sudo/Simple_Login_Registration)
+
+### 2. Library Management System
+
+A project for managing library resources.
+
+[View GitHub Repository](https://github.com/jananiv603-sudo/library)
+
+### 3. AI Matrimonial Matching System (VIVAHA_AI)
+
+An AI-based matrimonial profile matching project.
+
+[View GitHub Repository](https://github.com/jananiv603-sudo/VIVAHA_AI)
+
+## How to Run
+
+1. Clone or download this repository.
+2. Open the project folder.
+3. Open `index.html` in your web browser.
+
+## Internship Assignment
+
+**Organization:** SkillMe  
+**Week:** 1  
+**Assignment:** Your First Portfolio Page with HTML & CSS
+
+## Author
+
+Janani
+
+## Thank You!
+
+Thank you for visiting my personal portfolio!
