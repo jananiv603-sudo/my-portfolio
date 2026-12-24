@@ -35,6 +35,20 @@ This portfolio website was developed as part of my Week 1 Web Development Intern
 - Project buttons linking to GitHub repositories.
 - Profile image with meaningful alternative text.
 
+## Week 2 – Portfolio Screenshots
+
+### 1. Mobile Homepage
+![Mobile Homepage](Week2-Screenshots/mobile-home.jpeg)
+
+### 2. Mobile Navigation Menu
+![Mobile Navigation Menu](Week2-Screenshots/mobile-menu.jpeg)
+
+### 3. Desktop Technical Skills Section
+![Desktop Skills Section](Week2-Screenshots/skills-desktop.jpeg)
+
+### 4. Desktop Projects and JavaScript Filters
+![Desktop Projects and Filters](Week2-Screenshots/projects-filters-desktop.jpeg)
+
 ## My Projects
 
 ### 1. Simple Login & Registration
