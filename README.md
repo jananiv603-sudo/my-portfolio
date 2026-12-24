@@ -13,6 +13,12 @@ This portfolio website was developed as part of my Week 1 Web Development Intern
 - CSS Variables
 - Flexbox
 
+## Week 2 Updates
+
+- Mobile-first responsive layout with media queries
+- Hamburger menu using JavaScript
+- Project cards rendered from an array, with filters
+
 ## Portfolio Sections
 
 - **Header:** Website navigation.

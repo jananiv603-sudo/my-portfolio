@@ -22,7 +22,9 @@
 
             <a href="#home" class="logo">JANANI<span>.</span></a>
 
-            <ul class="nav-links">
+            <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button>
+
+            <ul class="nav-links" id="nav">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -274,114 +276,14 @@
             </div>
 
 
-            <div class="projects-container">
-
-
-                <!-- Project 1 -->
-                <article class="project-card">
-
-                    <div class="project-number">01</div>
-
-                    <div class="project-icon">🔐</div>
-
-                    <h3>Login & Registration System</h3>
-
-                    <p>
-                        A user authentication application that
-                        allows users to register, log in and
-                        access their accounts through a
-                        database-connected system.
-                    </p>
-
-                    <h4>Technologies Used</h4>
-
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>Flask</span>
-                        <span>MySQL</span>
-                    </div>
-
-                    <a href="https://github.com/jananiv603-sudo/Simple_Login_Registration"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-btn">
-                      View Project
-                    </a>
-            
-                
-                </article>
-
-
-                <!-- Project 2 -->
-                <article class="project-card">
-
-                    <div class="project-number">02</div>
-
-                    <div class="project-icon">📚</div>
-
-                    <h3>Library Management System</h3>
-
-                    <p>
-                        An application designed to organise
-                        library records, manage book information
-                        and simplify library management operations.
-                    </p>
-
-                    <h4>Technologies Used</h4>
-
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>Apache</span>
-                        <span>MySQL</span>
-                        <span>XAMPP</span>
-                        <span>PHP</span>
-                    </div>
-
-                    <a href="https://github.com/jananiv603-sudo/library"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="project-btn">
-                          View Project
-                    </a>
-
-                </article>
-
-
-                <!-- Project 3 -->
-                <article class="project-card">
-
-                    <div class="project-number">03</div>
-
-                    <div class="project-icon">💍</div>
-
-                    <h3>AI Matrimonial Matching System</h3>
-
-                    <p>
-                        An AI-powered matrimonial application
-                        that evaluates profile compatibility
-                        and helps identify suitable matches
-                        based on profile attributes.
-                    </p>
-
-                    <h4>Technologies Used</h4>
-
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>SQLite</span>
-                        <span>Ollama</span>
-                        <span>Llama</span>
-                    </div>
-                    
-                    <a href="https://github.com/jananiv603-sudo/VIVAHA_AI"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="project-btn">
-                         View Project
-                    </a>
-                    
-                </article>
-
+            <div class="filters">
+                <button data-tag="All" class="active">All</button>
+                <button data-tag="Python">Python</button>
+                <button data-tag="PHP">PHP</button>
+                <button data-tag="AI">AI</button>
             </div>
+
+            <div class="projects-container"></div>
 
         </section>
 
@@ -462,9 +364,11 @@
 
         <p>© 2026 Janani. All Rights Reserved.</p>
 
-        <p>Designed & Built with ♡ using HTML and CSS.</p>
+        <p>Designed & Built with ♡ using HTML, CSS and JavaScript.</p>
 
     </footer>
+
+    <script src="script.js"></script>
 
 </body>
 
