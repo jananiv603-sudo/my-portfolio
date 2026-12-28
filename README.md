@@ -53,24 +53,6 @@ This portfolio website was developed as part of my Week 1 Web Development Intern
 
 [View Desktop Projects and Filters](Week2-Screenshots/projects-filters-desktop.jpeg)
 
-## Week 3 - Live GitHub Repositories & Dark Mode
-
-### 1. GitHub Repositories - Light Mode
-
-[View GitHub Repositories - Light Mode](Week3-Screenshots/github-light.jpeg)
-
-### 2. GitHub Repositories - Dark Mode
-
-[View GitHub Repositories - Dark Mode](Week3-Screenshots/github-dark.jpeg)
-
-### 3. Dark Mode Toggle
-
-[View Dark Mode Toggle](Week3-Screenshots/dark-mode-toggle.jpeg)
-
-### 4. GitHub API Error Handling
-
-[View Error Handling](Week3-Screenshots/error-handling.jpeg)
-
 ## My Projects
 
 ### 1. Simple Login & Registration
@@ -121,6 +103,24 @@ An AI-based matrimonial profile matching project.
 - JavaScript
 - GitHub REST API
 - localStorage
+
+## Week 3 - Live GitHub Repositories & Dark Mode
+
+### 1. GitHub Repositories - Light Mode
+
+[View GitHub Repositories - Light Mode](Week3-Screenshots/github-light.jpeg)
+
+### 2. GitHub Repositories - Dark Mode
+
+[View GitHub Repositories - Dark Mode](Week3-Screenshots/github-dark.jpeg)
+
+### 3. Dark Mode Toggle
+
+[View Dark Mode Toggle](Week3-Screenshots/dark-mode-toggle.jpeg)
+
+### 4. GitHub API Error Handling
+
+[View Error Handling](Week3-Screenshots/error-handling.jpeg)
 
 ### Week 3 Highlights
 
