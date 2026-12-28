@@ -29,7 +29,11 @@
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#github-repos">GitHub Repos</a></li>
                 <li><a href="#contact">Contact</a></li>
+                <button id="theme-toggle" class="theme-toggle" type="button">
+    🌙
+</button>
             </ul>
 
         </nav>
@@ -258,34 +262,57 @@
 
         </section>
 
+        
+<!-- Projects Section -->
+<section id="projects" class="projects section">
 
-        <!-- Projects Section -->
-        <section id="projects" class="projects section">
+    <div class="section-heading">
 
-            <div class="section-heading">
+        <p class="section-label">MY WORK</p>
 
-                <p class="section-label">MY WORK</p>
+        <h2 class="section-title">Featured Projects</h2>
 
-                <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">
+            A glimpse into the applications I've developed
+            and the technologies behind them.
+        </p>
 
-                <p class="section-subtitle">
-                    A glimpse into the applications I've developed
-                    and the technologies behind them.
-                </p>
+    </div>
 
-            </div>
+    <div class="filters">
+        <button data-tag="All" class="active">All</button>
+        <button data-tag="Python">Python</button>
+        <button data-tag="PHP">PHP</button>
+        <button data-tag="AI">AI</button>
+    </div>
+
+    <div class="projects-container"></div>
+
+</section>
 
 
-            <div class="filters">
-                <button data-tag="All" class="active">All</button>
-                <button data-tag="Python">Python</button>
-                <button data-tag="PHP">PHP</button>
-                <button data-tag="AI">AI</button>
-            </div>
+<!-- GitHub Repositories Section -->
+<section id="github-repos" class="projects section">
 
-            <div class="projects-container"></div>
+    <div class="section-heading">
 
-        </section>
+        <p class="section-label">MY GITHUB</p>
+
+        <h2 class="section-title">My GitHub Repositories</h2>
+
+        <p class="section-subtitle">
+            Explore my latest projects and repositories on GitHub.
+        </p>
+
+    </div>
+
+    <p id="repos-status">Loading...</p>
+
+    <div id="github-repos-container"
+         class="projects-container">
+    </div>
+
+</section>
 
 
         <!-- Contact Section -->

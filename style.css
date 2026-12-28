@@ -16,6 +16,21 @@
     --main-font: 'Segoe UI', Arial, sans-serif;
 }
 
+/* =================================
+   DARK THEME
+================================= */
+
+body.dark {
+    --primary: #e58aaa;
+    --primary-dark: #f0a6c0;
+    --light-pink: #302630;
+    --cream: #1e1b20;
+    --white: #29252c;
+    --dark-text: #f5edf2;
+    --light-text: #d0c2cc;
+    --border-color: #51414d;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -562,4 +577,28 @@ section {
 @media (min-width: 901px) {
     .hero h1 { font-size: 58px; }
     .projects-container { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+/* =================================
+   DARK MODE TOGGLE BUTTON
+================================= */
+
+.theme-toggle {
+    background: var(--light-pink);
+    color: var(--dark-text);
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+    background: var(--primary);
+    color: var(--white);
+    transform: scale(1.1);
 }

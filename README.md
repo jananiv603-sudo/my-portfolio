@@ -53,6 +53,24 @@ This portfolio website was developed as part of my Week 1 Web Development Intern
 
 [View Desktop Projects and Filters](Week2-Screenshots/projects-filters-desktop.jpeg)
 
+## Week 3 - Live GitHub Repositories & Dark Mode
+
+### 1. GitHub Repositories - Light Mode
+
+[View GitHub Repositories - Light Mode](Week3-Screenshots/github-light.jpeg)
+
+### 2. GitHub Repositories - Dark Mode
+
+[View GitHub Repositories - Dark Mode](Week3-Screenshots/github-dark.jpeg)
+
+### 3. Dark Mode Toggle
+
+[View Dark Mode Toggle](Week3-Screenshots/dark-mode-toggle.jpeg)
+
+### 4. GitHub API Error Handling
+
+[View Error Handling](Week3-Screenshots/error-handling.jpeg)
+
 ## My Projects
 
 ### 1. Simple Login & Registration
@@ -84,9 +102,33 @@ An AI-based matrimonial profile matching project.
 **Organization:** SkillMe  
 **Week:** 1  
 **Assignment:** Your First Portfolio Page with HTML & CSS
+## Week 3 – Live GitHub Repositories & Dark Mode
+
+### New Features
+
+- Integrated GitHub REST API using JavaScript fetch and async/await.
+- Displayed real public GitHub repositories dynamically.
+- Added repository descriptions, programming languages and star counts.
+- Implemented loading and error messages.
+- Added dark mode and light mode toggle.
+- Used localStorage to remember the visitor's theme preference.
+- Maintained responsive portfolio design.
+
+### Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- GitHub REST API
+- localStorage
+
+### Week 3 Highlights
+
+The portfolio now fetches live repository information directly
+from GitHub and provides an interactive dark/light theme.
 
 ## Author
-
+v
 Janani
 
 ## Thank You!
