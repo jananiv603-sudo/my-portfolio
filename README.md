@@ -128,8 +128,7 @@ The portfolio now fetches live repository information directly
 from GitHub and provides an interactive dark/light theme.
 
 ## Author
-v
-Janani
+Janani V
 
 ## Thank You!
 
